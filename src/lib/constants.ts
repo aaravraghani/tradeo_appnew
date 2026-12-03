@@ -38,16 +38,19 @@ export const PAIN_POINTS = [
     id: 1,
     emoji: "😰",
     text: "Complex jargon makes investing scary",
+    fix: "Plain-language lessons with local examples",
   },
   {
     id: 2,
     emoji: "💸",
     text: "Afraid of losing real money learning",
+    fix: "Practise with $100K of virtual cash",
   },
   {
     id: 3,
     emoji: "😴",
     text: "Traditional courses are boring and long",
+    fix: "5-minute lessons with XP, streaks & badges",
   },
 ]
 
@@ -123,3 +126,19 @@ export const NAV_LINKS = [
 ]
 
 
+
+// Illustrative prices for the landing-page ticker (not live market data)
+export const TICKER_STOCKS = [
+  { symbol: "GOTO", price: 84, change: 8.3 },
+  { symbol: "GRAB", price: 4.62, change: 15.7 },
+  { symbol: "SE", price: 118.4, change: 3.2 },
+  { symbol: "BBCA", price: 9875, change: -0.8 },
+  { symbol: "D05", price: 38.2, change: 1.4 },
+  { symbol: "PTT", price: 33.5, change: -1.2 },
+  { symbol: "MAYBANK", price: 10.9, change: 0.6 },
+  { symbol: "VNM", price: 67.3, change: 2.1 },
+  { symbol: "JFC", price: 262, change: -0.4 },
+  { symbol: "TLKM", price: 2950, change: 1.9 },
+  { symbol: "AIRPORT", price: 61.25, change: 4.4 },
+  { symbol: "BDO", price: 151.8, change: -2.3 },
+]

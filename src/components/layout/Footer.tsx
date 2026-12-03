@@ -8,18 +8,18 @@ export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="bg-text-primary text-white py-12">
+    <footer className="bg-ink text-white py-14">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="col-span-1">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
+              <div className="w-9 h-9 bg-gradient-to-br from-primary to-mint rounded-xl flex items-center justify-center text-ink font-display font-extrabold text-xl">
                 T
               </div>
-              <span className="text-xl font-bold">{APP_NAME}</span>
+              <span className="font-display text-xl font-extrabold">{APP_NAME}</span>
             </div>
-            <p className="text-text-secondary text-sm">
+            <p className="text-white/50 text-sm">
               Learn to invest like playing a game. Built for Southeast Asian youth.
             </p>
           </div>
@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-gray-800">
+        <div className="mt-12 pt-8 border-t border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm text-gray-400">
               © {currentYear} {APP_NAME}. All rights reserved.
